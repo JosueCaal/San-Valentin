@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Quieres ser mi San Valentín?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <!-- Cargamos la biblioteca canvas-confetti desde un CDN. Esta biblioteca
+         permite crear efectos de confeti con formas personalizadas como emojis.
+         Consultamos la documentación oficial para incluir la última versión disponible【284155622320499†L40-L43】. -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Contenedor principal con la pregunta y los botones -->
+    <div class="container">
+        <h1>Hola Nena Preciosa ¿Quieres ser mi San Valentin ?</h1>
+        <div class="buttons">
+            <button id="yesButton">¡Sí acepto!</button>
+            <button id="noButton">No</button>
+        </div>
+    </div>
+
+    <!-- Contenedor oculto que muestra el resultado (mensaje e imágenes) -->
+    <div id="messageContainer" class="hidden">
+        <h2 id="messageText"></h2>
+        <div id="imagesContainer"></div>
+        <button id="backButton">Volver</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

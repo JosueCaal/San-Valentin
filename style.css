@@ -1,0 +1,148 @@
+/*
+ * Este archivo define los estilos de la página de San Valentín.
+ * Se utiliza un fondo degradado suave y colores románticos para
+ * crear un ambiente acogedor. Los botones tienen transiciones suaves
+ * al pasar el ratón por encima para añadir dinamismo.
+ */
+
+/* Estilo general del cuerpo */
+body {
+    background: linear-gradient(120deg, #ffe6e6, #fff5f5);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Convertimos el body en contenedor relativo para que los elementos
+       absolutamente posicionados (si se necesitara) se alineen con
+       respecto a él. */
+    position: relative;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal */
+h1 {
+    font-size: 2.5rem;
+    color: #e63946;
+    margin-bottom: 30px;
+}
+
+/* Agrupación de botones */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Convertimos el contenedor de botones en relativo para que el botón
+       "No" (posicionamiento absoluto) pueda moverse dentro de este contenedor. */
+    position: relative;
+}
+
+/* Estilo base de los botones */
+.buttons button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    font-weight: bold;
+}
+
+/* Botón Sí */
+#yesButton {
+    background-color: #d8f3dc;
+    color: #2a9d8f;
+}
+
+#yesButton:hover {
+    background-color: #95d5b2;
+    transform: scale(1.05);
+}
+
+/* Botón No */
+#noButton {
+    background-color: #f8d7da;
+    color: #c1121f;
+    /* Posicionamiento absoluto relativo al contenedor .buttons. Esto permite que
+       el botón "No" se desplace dentro de ese contenedor sin alterar el
+       flujo de otros elementos (como el botón "Sí"). */
+    position: absolute;
+    /* Capa superior para que el botón aparezca encima en su movimiento. */
+    z-index: 10;
+    /* Transiciones suaves al mover la posición (top/left) y al cambiar color/escala. */
+    transition: top 0.3s ease, left 0.3s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+#noButton:hover {
+    background-color: #f5c2c7;
+    transform: scale(1.05);
+}
+
+/* Ocultar elementos cuando tengan la clase hidden */
+.hidden {
+    display: none;
+}
+
+/* Contenedor de mensaje que aparece tras pulsar un botón */
+#messageContainer {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 90%;
+}
+
+#messageText {
+    font-size: 1.8rem;
+    color: #6a0dad;
+    margin-bottom: 20px;
+}
+
+/* Imágenes dentro del mensaje */
+#imagesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#imagesContainer img {
+    max-width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+#imagesContainer img:hover {
+    transform: scale(1.08);
+}
+
+/* Botón para volver al menú principal */
+#backButton {
+    margin-top: 30px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #ffd6ff;
+    color: #5a189a;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#backButton:hover {
+    background-color: #e0aaff;
+    transform: scale(1.05);
+}
